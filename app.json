@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Mecenate Feed",
+    "slug": "mecenate-feed",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mecenate.feedtest"
+    },
+    "android": {
+      "package": "com.mecenate.feedtest",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "extra": {
+      "apiBaseUrl": "https://k8s.mectest.ru/test-app"
+    }
+  }
+}
